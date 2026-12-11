@@ -38,3 +38,4 @@ data/*.db
 /plans
 /.playwright-mcp
 reasonix.toml
+.reasonix
